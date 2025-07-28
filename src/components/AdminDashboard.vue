@@ -243,7 +243,7 @@
                     <td>{{ item.score }} / {{ item.total_questions }}</td>
                     <td>{{ Math.round(item.percentage) }}%</td>
                     <td>
-                      {{ new Date(item.date).toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }) }}
+                      {{ new Date(item.date).toLocaleDateString('en-IN', { timeZone: 'Asia/Kolkata' }) }}
                       <span class="text-muted" style="font-size:0.85em;">(IST)</span>
                     </td>
                   </tr>
